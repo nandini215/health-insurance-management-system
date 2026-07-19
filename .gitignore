@@ -1,0 +1,36 @@
+# Compiled Java / Maven
+target/
+*.class
+*.jar
+*.war
+!.mvn/wrapper/maven-wrapper.jar
+
+# Logs & crash dumps
+*.log
+hs_err_pid*.log
+replay_pid*.log
+
+# Environment / secrets
+.env
+.env.*
+!*.env.example
+application-local.properties
+
+# Generated reports
+insurance-service/reports/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database dumps (may contain local test data — never commit real dumps)
+*.sql

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Ambulance Patient Discharge</title>
+</head>
+<body>
+    <h2>Ambulance Patient Discharge Information</h2>
+    
+    <table border="1">
+        <tr>
+            <th>Date</th>
+            <th>Patient Name</th>
+            <th>Final Amount</th>
+        </tr>
+        
+       
+        <tr th:each="l : ${ambulance3}" th:field="${l}">        
+        <td th:text="${l.patientid}"></td>   
+        <td th:text="${l.date}"></td>
+        <td th:text="${l.finalamount}"></td> 
+       </tr>
+    </table>
+    
+    <p>Sum of Final Amount: <span th:text="${ambulance3}"></span></p>
+</body>
+</html>
